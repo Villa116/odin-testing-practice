@@ -1,0 +1,61 @@
+# Testing Practice
+
+Unit tests and implementations for The Odin Project's JavaScript Testing Practice assignment, built using Test-Driven Development (TDD) with Jest, Babel, and ESLint.
+
+## Implemented Modules
+
+| Module | Description | Key Edge Cases Tested |
+| :--- | :--- | :--- |
+| `capitalize` | Capitalizes the first character of a string | Empty strings, single characters, already-capitalized strings, mixed casing, leading spaces/punctuation |
+| `reverseString` | Reverses a string while preserving Unicode code points | Multi-word strings with spaces/punctuation, casing, single characters, empty strings, surrogate pairs |
+| `calculator` | Object providing `add`, `subtract`, `divide`, and `multiply` | Positive/negative sign combinations, zero, floating-point precision, division by zero errors |
+| `caesarCipher` | Shifts alphabetic characters by a given shift factor | Wrapping (`z` to `a`, `Z` to `A`), case preservation, punctuation/spaces/digits, negative and large shifts |
+| `analyzeArray` | Returns `{ average, min, max, length }` for an array of numbers | Positive/negative/zero values, single-element arrays, floating-point values, empty array errors |
+
+## 📁 File Structure
+
+```
+├── src/
+│   ├── capitalize.js
+│   ├── reverseString.js
+│   ├── calculator.js
+│   ├── caesarCipher.js
+│   └── analyzeArray.js
+├── tests/
+│   ├── capitalize.test.js
+│   ├── reverseString.test.js
+│   ├── calculator.test.js
+│   ├── caesarCipher.test.js
+│   └── analyzeArray.test.js
+├── babel.config.cjs
+├── eslint.config.js
+└── package.json
+```
+
+## 💻 Installation & Usage
+
+1. Clone the repo
+```
+git clone https://github.com/Villa116/odin-testing-practice
+```
+
+2. Enter the folder
+```
+cd odin-testing-practice
+```
+
+3. Install dependencies
+```
+npm install
+```
+
+4. Run Jest tests
+```
+npm test
+```
+5. Run ESLint
+```
+npx eslint
+```
+
+---
